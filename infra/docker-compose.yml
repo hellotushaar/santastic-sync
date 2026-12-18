@@ -1,0 +1,11 @@
+services:
+  extenddb:
+    image: extenddb/extenddb-dev:latest
+    container_name: santastic-sync-db
+    ports:
+      - "127.0.0.1:18080:18080"
+    volumes:
+      - extenddb_data:/var/lib/extenddb
+
+volumes:
+  extenddb_data:
